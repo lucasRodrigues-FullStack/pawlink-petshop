@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cadastro - PawLink</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&family=Roboto+Condensed:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header>
+      <h1>PETSHOP PAWLINK</h1>
+      <nav>
+        <a href="index.html">INICIO</a>
+        <a href="cadastro.html">CADASTRO</a>
+        <a href="produtos.html">PRODUTOS</a>
+        <a href="servicos.html">SERVIÇOS</a>
+      </nav>
+    </header>
+
+    <main class="pagina-cadastro">
+      <h2>Cadastro do Cliente e Pet</h2>
+
+      <form id="formCadastro" class="form-box" action="formsubmit.co/rukasusann@gmail.com" method="POST">
+        <h3>Dados do Cliente</h3>
+
+        <label>Nome completo:</label>
+        <input type="text" required placeholder="Seu nome" />
+
+        <label>Endereço:</label>
+        <input type="text" required placeholder="Rua, número, bairro" />
+
+        <label>CPF:</label>
+        <input
+          type="text"
+          required
+          pattern="\d{11}"
+          placeholder="Somente números"
+        />
+
+        <label>Telefone:</label>
+        <input type="tel" required placeholder="(XX) XXXXX-XXXX" />
+
+        <label>E-mail:</label>
+        <input type="email" required placeholder="seuemail@exemplo.com" />
+
+        <label>Sexo:</label>
+        <div class="radio-group">
+          <input type="radio" name="sexo" value="M" required /> Masculino
+          <input type="radio" name="sexo" value="F" /> Feminino
+          <input type="radio" name="sexo" value="O" /> Outro
+        </div>
+
+        <hr />
+
+        <h3>Dados do Pet</h3>
+
+        <label>Nome do pet:</label>
+        <input type="text" required placeholder="Ex: Thor" />
+
+        <label>Raça:</label>
+        <input type="text" required placeholder="Ex: Golden Retriever" />
+
+        <label>Idade (anos):</label>
+        <input type="number" min="0" required />
+
+        <button type="submit" class="btn-primary">Cadastrar</button>
+      </form>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__conteudo">
+        <h3>PetShop PawLink</h3>
+        <p>Rua Fictícia, XX - Porto Alegre/RS</p>
+        <p>(51) 99999-9999 | contato@pawlink.com</p>
+        <p>© 2025 PawLink - Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

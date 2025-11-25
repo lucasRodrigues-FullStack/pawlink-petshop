@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Serviços - PawLink</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&family=Roboto+Condensed:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <h1>PETSHOP PAWLINK</h1>
+      <nav>
+        <a href="index.html">INICIO</a>
+        <a href="cadastro.html">CADASTRO</a>
+        <a href="produtos.html">PRODUTOS</a>
+        <a href="servicos.html">SERVICOS</a>
+      </nav>
+    </header>
+
+    <main class="pagina-servicos">
+      <section class="servicos-intro">
+        <h2>Serviços oferecidos pela PawLink</h2>
+        <p>
+          Oferecemos cuidados completos para o seu pet, sempre com atenção,
+          carinho e profissionais especializados. Escolha o serviço desejado
+          para ver detalhes e agendar.
+        </p>
+      </section>
+
+      <section class="servico-detalhe">
+        <img src="images/banho-tosa.jpg" alt="Banho em cachorro" />
+
+        <div class="servico-texto">
+          <h3>Banho</h3>
+          <p>
+            Banho completo com produtos especiais, secagem segura e cuidado
+            profissional para garantir saúde, limpeza e bem-estar ao seu pet.
+          </p>
+          <a href="cadastro.html" class="btn-primary">Agendar</a>
+        </div>
+      </section>
+
+      <section class="servico-detalhe">
+        <img src="images/shampoo.jpeg" alt="Tosa de cachorro" />
+
+        <div class="servico-texto">
+          <h3>Tosa</h3>
+          <p>
+            Tosa higiênica, completa ou personalizada, sempre realizada por
+            profissionais experientes para deixar seu pet confortável e bonito.
+          </p>
+          <a href="cadastro.html" class="btn-primary">Agendar</a>
+        </div>
+      </section>
+
+      <section class="servico-detalhe">
+        <img src="images/adestramento.jpg" alt="Pet sendo transportado" />
+
+        <div class="servico-texto">
+          <h3>Tele-busca / Entrega</h3>
+          <p>
+            Buscamos seu pet em casa com total segurança e cuidado, evitando
+            deslocamentos e garantindo praticidade para você.
+          </p>
+          <a href="cadastro.html" class="btn-primary">Agendar</a>
+        </div>
+      </section>
+
+      <section id="agendamento" class="agendamento-box">
+        <h2>Agendamento de Serviços</h2>
+
+        <form id="formAgendamento" action="formsubmit.co/rukasusann@gmail.com" method="POST">
+          <label for="servico">Serviço desejado:</label>
+          <select id="servico" required>
+            <option value="Banho">Banho</option>
+            <option value="Tosa">Tosa</option>
+          </select>
+
+          <label>Forma de atendimento:</label>
+          <div class="radio-group">
+            <input type="radio" name="forma" value="tele-busca" required />
+            Tele-busca
+            <input type="radio" name="forma" value="entrega" /> Entrega no local
+          </div>
+
+          <label for="data">Data:</label>
+          <input type="date" id="data" required />
+
+          <label for="hora">Horário:</label>
+          <input type="time" id="hora" required />
+
+          <button type="submit" class="btn-primary">
+            Confirmar Agendamento
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__conteudo">
+        <h3>PetShop PawLink</h3>
+        <p>Rua Fictícia, XX - Porto Alegre/RS</p>
+        <p>(51) 99999-9999 | contato@pawlink.com</p>
+        <p>© 2025 PawLink - Todos os direitos reservados.</p>
+      </div>
+    </footer>
+    <script src="js/script.js"></script>
+  </body>
+</html>
